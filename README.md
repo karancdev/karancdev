@@ -28,7 +28,7 @@ I build fast, lightweight web products, developer tools, and interactive 3D brow
 
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **BugSnap** | 7.4 KB Shadow DOM bug-report widget for AI coding workflows. Captures URL, viewport, last 20 console errors, and an optional snapshot — copy as Markdown into Cursor, Claude Code, Codex, or Droid. | TypeScript · Cloudflare Workers · D1 | [Live App](https://bugsnap.karanchoudharyyt.workers.dev) |
+| **BugSnap** | Free & open-source (MIT) 7.4 KB Shadow DOM bug-report widget for AI coding workflows. Captures URL, viewport, last 20 console errors, and an optional snapshot — copy as Markdown into Cursor, Claude Code, Codex, or Droid. | TypeScript · Cloudflare Workers · D1 | [Live App](https://bugsnap.karanchoudharyyt.workers.dev) · [Repo](https://github.com/karancdev/bugsnap) |
 | **Mumbai Monsoon** | Drive an auto-rickshaw through Mumbai at midnight in monsoon rain. Entire 3D game in one HTML file with procedurally generated textures, rain, and audio. | Three.js · Procedural Web Audio | [Play Live](https://karancdev.github.io/mumbai-monsoon/) · [Repo](https://github.com/karancdev/mumbai-monsoon) |
 | **AI Rack** | Interactive 3D teardown of an NVIDIA Vera Rubin NVL72 supercomputer rack — pull apart racks, compute trays, superchips, and GPUs in the browser. | Three.js · HTML5 | [Explore 3D](https://karancdev.github.io/ai-rack/) · [Repo](https://github.com/karancdev/ai-rack) |
 | **Vice Surfers** | GTA x Subway Surfers endless 3D browser runner down Ocean Drive with wanted levels, roadblocks, and police choppers. | Three.js · JavaScript | [Play Live](https://karancdev.github.io/Vice-Surfers/) · [Repo](https://github.com/karancdev/Vice-Surfers) |
