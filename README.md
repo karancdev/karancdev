@@ -6,7 +6,7 @@
 
 [![X Follow](https://img.shields.io/badge/X-@karanC__12-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/karanC_12)
 [![Ambassador](https://img.shields.io/badge/Ambassador-Factory-111827?style=for-the-badge)](https://factory.ai)
-[![Ambassador](https://img.shields.io/badge/Ambassador-GMI_Cloud-0f172a?style=for-the-badge)](https://gmicloud.ai)
+[![Ambassador](https://img.shields.io/badge/Ambassador-Capy-0f172a?style=for-the-badge)](https://capy.ai)
 [![BugSnap Live](https://img.shields.io/badge/Live_Demo-BugSnap-10b981?style=for-the-badge)](https://getbugsnap.pages.dev)
 
 </div>
