@@ -20,7 +20,7 @@ I build fast, lightweight web products, developer tools, and interactive 3D brow
 
 - **Building:** Open-source developer tools & zero-bloat web apps
 - **Focus:** AI coding workflows, Cloudflare edge apps, and interactive 3D on the web
-- **Ambassador:** [Factory](https://factory.ai) [GMI Cloud](https://gmicloud.ai) [Capy](https://capy.ai)
+- **Ambassador:** [Factory](https://factory.ai) / [GMI Cloud](https://gmicloud.ai) / [Capy](https://capy.ai)
   
 - **Reach me:** DM on X [@karanC_12](https://x.com/karanC_12) for collabs or feedback
 
