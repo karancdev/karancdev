@@ -7,6 +7,7 @@
 [![X Follow](https://img.shields.io/badge/X-@karanC__12-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/karanC_12)
 [![Ambassador](https://img.shields.io/badge/Ambassador-Factory-111827?style=for-the-badge)](https://factory.ai)
 [![Ambassador](https://img.shields.io/badge/Ambassador-Capy-0f172a?style=for-the-badge)](https://capy.ai)
+[![Ambassador](https://img.shields.io/badge/Ambassador-GMI_Cloud-0f172a?style=for-the-badge)](https://gmicloud.ai)
 [![BugSnap Live](https://img.shields.io/badge/Live_Demo-BugSnap-10b981?style=for-the-badge)](https://getbugsnap.pages.dev)
 
 </div>
@@ -19,7 +20,8 @@ I build fast, lightweight web products, developer tools, and interactive 3D brow
 
 - **Building:** Open-source developer tools & zero-bloat web apps
 - **Focus:** AI coding workflows, Cloudflare edge apps, and interactive 3D on the web
-- **Ambassador:** [Factory](https://factory.ai) & [GMI Cloud](https://gmicloud.ai)
+- **Ambassador:** [Factory](https://factory.ai) [GMI Cloud](https://gmicloud.ai) [Capy](https://capy.ai)
+  
 - **Reach me:** DM on X [@karanC_12](https://x.com/karanC_12) for collabs or feedback
 
 ---
